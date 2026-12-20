@@ -1,4 +1,4 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXT-X-STREAM-INF:BANDWIDTH=2000000
-https://s.catcast.tv/content/48023/index.m3u8?token=61a895114ff5ff7755c00a8475779c5f
+https://autopilot.catcast.tv/mobile.m3u8?channel_id=48023&token=5f27f73c98b9cf3eb3187eed0e94d7f2&server=v2.catcast.tv
